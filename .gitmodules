@@ -1,0 +1,6 @@
+[submodule "zolverz-vitedash-vite-antd-dashboard-template"]
+	path = zolverz-vitedash-vite-antd-dashboard-template
+	url = ../zolverz-vitedash-vite-antd-dashboard-template.git
+[submodule "zolverz-api-dashboard"]
+	path = zolverz-api-dashboard
+	url = ../zolverz-api-dashboard.git
